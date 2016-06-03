@@ -1,0 +1,2 @@
+这是一个简单的demo主要是为了让人初步的理解javaScriptCore，好更方便的让oc和js交互
+
